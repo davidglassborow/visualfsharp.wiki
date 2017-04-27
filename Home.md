@@ -23,6 +23,7 @@ In csc, under " - CODE GENERATION - "
 - [update the spec to do what C# is doing](https://github.com/dotnet/coreclr/issues/1615)
 - [roslyn uber issue](https://github.com/dotnet/roslyn/issues/372)
 - [roslyn deterministic mvid+guid](https://github.com/dotnet/roslyn/issues/926)
+- [Original issue](https://github.com/Microsoft/visualfsharp/issues/1042)
 
 From http://blog.paranoidcoding.com/2016/04/05/deterministic-builds-in-roslyn.html
 
